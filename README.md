@@ -9,6 +9,25 @@ I architect, build, and deploy serverless generative AI applications and Retriev
 
 ---
 
+💬 *Always open to collaborating on serverless cloud architectures, Amazon Bedrock implementations, and Python automation.*
+
+    ## 🏗️ Architecture Diagram
+
+```mermaid
+flowchart LR
+    User([👤 User Browser]) -->|1. Loads Static UI| S3[(🪣 Amazon S3\nStatic Website Hosting\nindex.html)]
+    User -->|2. POST /dev/chat\nJSON Payload| APIGW[🚪 Amazon API Gateway\nREST API + CORS]
+    APIGW -->|3. Lambda Proxy\nIntegration| Lambda[λ AWS Lambda\nPython 3.14 / ARM64\nchatbotlambda]
+    Lambda -->|4. InvokeModel API| Bedrock[🧠 Amazon Bedrock\nNova 2 Lite]
+    Bedrock -->|5. AI Response| Lambda
+    Lambda -.->|Logs & Metrics| CW[📊 Amazon CloudWatch]
+    IAM[🔐 AWS IAM\nLeast-Privilege Execution Role] -.->|Authorizes| Lambda
+    Lambda -->|6. JSON Response| APIGW
+    APIGW -->|7. HTTPS Response| User
+```
+
+---
+
 ### 🚀 Featured Projects
 
 * **[Serverless AI Chatbot on AWS](https://github.com/ajennings5/Build-a-Serverless-AI-Chatbot-using-Amazon-Bedrock-Lambda-API-Gateway)**
@@ -44,25 +63,6 @@ I architect, build, and deploy serverless generative AI applications and Retriev
 * **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
 * **Portfolio / Website:** [yourwebsite.com](https://yourwebsite.com)
 * **Email:** your.email@example.com
-
----
-
-💬 *Always open to collaborating on serverless cloud architectures, Amazon Bedrock implementations, and Python automation.*
-
-    ## 🏗️ Architecture Diagram
-
-```mermaid
-flowchart LR
-    User([👤 User Browser]) -->|1. Loads Static UI| S3[(🪣 Amazon S3\nStatic Website Hosting\nindex.html)]
-    User -->|2. POST /dev/chat\nJSON Payload| APIGW[🚪 Amazon API Gateway\nREST API + CORS]
-    APIGW -->|3. Lambda Proxy\nIntegration| Lambda[λ AWS Lambda\nPython 3.14 / ARM64\nchatbotlambda]
-    Lambda -->|4. InvokeModel API| Bedrock[🧠 Amazon Bedrock\nNova 2 Lite]
-    Bedrock -->|5. AI Response| Lambda
-    Lambda -.->|Logs & Metrics| CW[📊 Amazon CloudWatch]
-    IAM[🔐 AWS IAM\nLeast-Privilege Execution Role] -.->|Authorizes| Lambda
-    Lambda -->|6. JSON Response| APIGW
-    APIGW -->|7. HTTPS Response| User
-```
 
 
 
