@@ -60,7 +60,9 @@ flowchart LR
 ### 📫 Connect With Me
 
 * **GitHub:** [github.com/ajennings5](https://github.com/ajennings5)
-* **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+* **LinkedIn:** www.linkedin.com/in/anthony-jennings-306a65157
+
+](https://linkedin.com/in/your-profile)
 * **Portfolio / Website:** [yourwebsite.com](https://yourwebsite.com)
 * **Email:** your.email@example.com
 
