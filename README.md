@@ -61,10 +61,7 @@ flowchart LR
 
 * **GitHub:** [github.com/ajennings5](https://github.com/ajennings5)
 * **LinkedIn:** www.linkedin.com/in/anthony-jennings-306a65157
-
-](https://linkedin.com/in/your-profile)
-* **Portfolio / Website:** [yourwebsite.com](https://yourwebsite.com)
-* **Email:** your.email@example.com
+* **Email:** ajennings5@me.com
 
 
 
